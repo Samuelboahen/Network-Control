@@ -1,0 +1,5 @@
+# Only needed for the optional SSH-based router drivers (OpenWrt, MikroTik):
+paramiko>=3.4
+
+# Only needed to build the Windows .exe yourself (see BUILD_EXE.md):
+pyinstaller>=6.3
